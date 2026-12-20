@@ -1,9 +1,11 @@
 <div align="center">
 
-<img src="icon.png" width="128" alt="RustCord logo">
+<img src="icon.png" width="512" alt="RustCord logo">
 
 # DisWeb
 Lightweight web engine Discord client for Linux and Windows, built on Python. (PyQt6)
+
+<img src="Screenshot.png" width="900" alt="DisWeb showing friends, chats and servers list">
 
 </div>
 
