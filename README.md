@@ -3,7 +3,7 @@
 <img src="icon.png" width="128" alt="RustCord logo">
 
 # DisWeb
-Lightweight web engine Discord client for Linux and Windows, built on Python. (PyQt6)
+PyQt6 Discord client for Linux and Windows, built on Python.
 
 </div>
 
