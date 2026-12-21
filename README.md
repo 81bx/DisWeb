@@ -16,6 +16,8 @@ Lightweight web engine Discord client for Linux and Windows, built on Python. (P
 
 > [!TIP]
 > When you close **DisWeb** and launch it again, **you are been signout** and theres no fixs and **every voice channels (or calls)** doesn't work because **theres no premisson** on it.
+
+> [!TIP]
 > NOTE: A new version is fixed
 
 <div align="center">
