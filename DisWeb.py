@@ -6,7 +6,6 @@ from PyQt6.QtWidgets import QApplication, QMainWindow
 from PyQt6.QtWebEngineWidgets import QWebEngineView
 from PyQt6.QtWebEngineCore import QWebEngineProfile, QWebEnginePage
 
-# Local storage
 DATA_DIR = os.path.join(
     os.path.expanduser("~"),
     ".my_python_browser"
@@ -22,7 +21,6 @@ class Browser(QMainWindow):
         self.setWindowTitle("DisWeb")
         self.resize(1200, 800)
 
-        # Persistent browser profile
         self.profile = QWebEngineProfile("DisWeb", self)
 
         self.profile.setPersistentStoragePath(
@@ -38,7 +36,6 @@ class Browser(QMainWindow):
             .ForcePersistentCookies
         )
 
-        # Single browser window
         self.browser = QWebEngineView(self)
 
         page = QWebEnginePage(self.profile, self.browser)
@@ -46,7 +43,6 @@ class Browser(QMainWindow):
 
         self.setCentralWidget(self.browser)
 
-        # Website to open
         self.browser.setUrl(
             QUrl("https://discord.com/app")
         )
