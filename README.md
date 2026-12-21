@@ -5,8 +5,6 @@
 # DisWeb
 Lightweight web engine Discord client for Linux and Windows, built on Python. (PyQt6)
 
-<img src="Screenshot.png" width="900" alt="DisWeb showing friends, chats and servers list">
-
 </div>
 
 > [!WARNING]
@@ -19,4 +17,8 @@ Lightweight web engine Discord client for Linux and Windows, built on Python. (P
 > [!Caution]
 > The voice channels (or calls) doesn't work because theres no premisson on it
 
+<div align="center">
 
+<img src="Screenshot.png" width="900" alt="DisWeb showing friends, chats and servers list">
+
+</div>
