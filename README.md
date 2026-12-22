@@ -35,6 +35,16 @@ PyQt6 Discord client for Linux and Windows, built on Python.
 
 `build.bat`
 
+Or
+
+`build-onefile.bat`
+
+
+
 ### For Linux:
 
 `sh build.sh`
+
+Or
+
+`sh build-onefile.sh`
