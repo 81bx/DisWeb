@@ -22,3 +22,17 @@ PyQt6 Discord client for Linux and Windows, built on Python.
 <img src="Screenshot.png" width="900" alt="DisWeb showing friends, chats and servers list">
 
 </div>
+
+# Build
+
+To build it, You must have a Python 3 (with pip) and Git installed.
+
+This also needs `PyQt6`, `PyQt6-WebEngine` and `PyInstaller` (pip)
+
+### For Windows:
+
+`build.bat`
+
+### For Linux:
+
+`sh build.sh`
