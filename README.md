@@ -11,11 +11,13 @@ PyQt6 Discord client for Linux and Windows, built on Python.
 > DisWeb is **unofficial** and not made or endorsed by Discord. **Third-party clients are 
 > against Discord's Terms of Service** and could get your **account flagged**. Use it at your own **risk**.
 
-> [!TIP]
-> When you close **DisWeb** and launch it again, **you are been signout** and theres no fixs and **every voice channels (or calls)** doesn't work because **theres no premisson** on it.
+> [!WARNING]
+> DisWeb has fully problems because its a custom web client and theres I cannot do.
 
-> [!TIP]
-> NOTE: A new version is fixed
+Look for an screenshot (e.g. server channels failed to load messages)
+
+<img width="1206" height="833" alt="Server cannot load messages" src="https://github.com/user-attachments/assets/42d8753d-e49c-40a2-90c0-81d65ccab01d" />
+
 
 <div align="center">
 
