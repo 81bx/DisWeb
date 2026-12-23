@@ -24,7 +24,7 @@
 
 DisWeb RAM usage is using **200MB~/400MB~** less then **normal Discord client** whice is using more. (e.g. **700MB~** to **1GB~**)
 
-Here are the screenshot of btop:
+Here are the screenshot of btop (terminal-based resource monitor):
 
 <img width="854" height="18" alt="RAM usage, checked with btop" src="https://github.com/user-attachments/assets/80f7cc9f-4607-493a-b26c-c3f6e0fe0bc0" />
 
