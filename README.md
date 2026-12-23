@@ -1,7 +1,7 @@
 </div>
 
 > [!TIP]
-> Version 0.3 just been released and chnaged it something else.
+> Version 0.3 just been released and changed it something else.
 
 ---
 
