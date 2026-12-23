@@ -18,7 +18,7 @@ class Browser(QMainWindow):
     def __init__(self):
         super().__init__()
 
-        self.setWindowTitle("DisWeb")
+        self.setWindowTitle("DisWeb (Pre-release)")
         self.resize(1200, 800)
 
         self.profile = QWebEngineProfile("DisWeb", self)
@@ -50,7 +50,7 @@ class Browser(QMainWindow):
 
 if __name__ == "__main__":
     app = QApplication(sys.argv)
-    app.setApplicationName("DisWeb")
+    app.setApplicationName("DisWeb (Pre-release)")
 
     window = Browser()
     window.show()
