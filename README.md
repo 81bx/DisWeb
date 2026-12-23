@@ -22,6 +22,12 @@
 
 <img src="Screenshot.png" width="900" alt="DisWeb showing friends, chats and servers list">
 
+DisWeb RAM usage is using **200MB~/400MB~** less then **native Discord client** whice is using more.
+
+Here are the screenshot of btop:
+
+<img width="854" height="18" alt="RAM usage, checked with btop" src="https://github.com/user-attachments/assets/80f7cc9f-4607-493a-b26c-c3f6e0fe0bc0" />
+
 # Build
 
 > [!TIP]
