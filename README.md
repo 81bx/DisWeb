@@ -4,7 +4,7 @@
 > Release 0.2 (hotfix) just got released is to save data into your disk, not a microphone + camera premisson.
 
 > [!WARNING]
-> ~~DisWeb has fully problems because its a custom web client and theres something I cannot do with it. It just blocked the messages and not the client~~ I have to change from Stable (discord.com/app) to Canary (canary.discord.com/app) on the next version (0.3)
+> ~~DisWeb has fully problems because its a custom web client and theres something I cannot do with it. It just blocked the messages and not the client~~ I have to change from Stable (discord.com/app) to Canary (canary.discord.com/app) on the next version (0.3) and its gonna be the same thing I think.
 
 Look for an screenshot (e.g. server channels failed to load messages)
 
