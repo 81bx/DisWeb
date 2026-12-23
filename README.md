@@ -1,7 +1,8 @@
 </div>
 
 > [!WARNING]
-> DisWeb has fully problems because its a custom web client and theres I cannot do.
+> Release 0.2 (hotfix) just got released is to save data into your disk, not a microphone + camera premisson.
+> Also DisWeb has fully problems because its a custom web client and theres I cannot do with it. It just blocked the messages and not the client.
 
 Look for an screenshot (e.g. server channels failed to load messages)
 
