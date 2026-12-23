@@ -15,7 +15,7 @@ Look for an screenshot (e.g. server channels failed to load messages)
 
 <img src="icon.png" width="128" alt="DisWeb logo">
 
-# DisWeb
+### DisWeb
 PyQt6 Discord client for Linux and Windows, built on Python.
 
 </div>
