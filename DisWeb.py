@@ -21,7 +21,7 @@ class Browser(QMainWindow):
         self.setWindowTitle("DisWeb (Pre-release)")
         self.resize(1200, 800)
 
-        self.profile = QWebEngineProfile("DisWeb", self)
+        self.profile = QWebEngineProfile("DisWebGit", self)
 
         self.profile.setPersistentStoragePath(
             os.path.join(DATA_DIR, "storage")
