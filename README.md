@@ -14,11 +14,15 @@
 ### DisWeb
 `PyQt6` + `PyQt6-WebEngine` Discord client for Linux and Windows, built on Python.
 
+----
+
 Downloads:
 
-[Latest (Linux)](https://github.com/81bx/releases/0.3/DisWeb)
+[Latest (Linux)](https://github.com/81bx/DisWeb/releases/download/0.3/DisWeb)
 
 </div>
+
+----
 
 > [!WARNING]
 > DisWeb is **unofficial** and not made or endorsed by Discord. **Third-party clients are 
