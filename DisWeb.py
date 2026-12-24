@@ -44,7 +44,7 @@ class Browser(QMainWindow):
         self.setCentralWidget(self.browser)
 
         self.browser.setUrl(
-            QUrl("https://discord.com/app")
+            QUrl("https://ptb.discord.com/app")
         )
 
 
