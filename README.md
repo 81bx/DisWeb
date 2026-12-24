@@ -46,6 +46,8 @@ Here are the screenshot of btop (terminal-based resource monitor):
 > [!TIP]
 > This also needs `PyQt6`, `PyQt6-WebEngine` and `PyInstaller` (pip)
 
+See [OS requirements](https://github.com/81bx/DisWeb/blob/main/SYSREQ.md) before doing it.
+
 ### For Windows:
 
 `build.bat`
