@@ -1,3 +1,3 @@
 @echo off
 
-pyinstaller DisWeb.py --uac-uiaccess --windowed --onefile -n DisWeb -i DisWeb.ico
+pyinstaller DisWeb.py --windowed --onefile -n DisWeb -i DisWeb.ico
