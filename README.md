@@ -39,14 +39,14 @@ Here are the screenshot of btop (terminal-based resource monitor):
 <img width="854" height="18" alt="RAM usage, checked with btop" src="https://github.com/user-attachments/assets/80f7cc9f-4607-493a-b26c-c3f6e0fe0bc0" />
 
 # Build
+> [!TIP]
+> See [OS requirements](https://github.com/81bx/DisWeb/blob/main/SYSREQ.md) before doing it.
 
 > [!TIP]
 > To build it, You must have a Python 3 (with pip) and Git installed.
 
 > [!TIP]
 > This also needs `PyQt6`, `PyQt6-WebEngine` and `PyInstaller` (pip)
-
-See [OS requirements](https://github.com/81bx/DisWeb/blob/main/SYSREQ.md) before doing it.
 
 ### For Windows:
 
